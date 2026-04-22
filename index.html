@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andrey Alexander Paez Henao — Hoja de Vida</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+  <!-- SENA BANNER -->
+  <div class="sena-banner">
+    <div class="sena-badge">
+      <div class="sena-logo">S</div>
+      <span class="sena-text">SENA — Servicio Nacional de Aprendizaje</span>
+    </div>
+    <div class="sena-sep"></div>
+    <span class="sena-tag">Contrato de Aprendizaje · Prácticas · Desarrollo de Software</span>
+  </div>
+
+  <div class="cv" id="cvDoc">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="photo-frame">
+          <img src="WhatsApp Image 2026-04-12 at 6.28.57 PM.jpeg" alt="Andrey Paez">
+          <div class="photo-ring"></div>
+        </div>
+        <h1 class="name">Andrey Alexander<br><span>Paez Henao</span></h1>
+        <p class="role">Técnico en Desarrollo de Software</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="side-block">
+        <h3 class="side-title">Contacto</h3>
+        <a class="contact-item" href="https://wa.me/573171971432" target="_blank">
+          <span class="ci whatsapp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="#111111">
+              <path d="M16.003 3C9.374 3 4 8.374 4 15.003c0 2.138.57 4.243 1.652 6.088L4 29l8.11-1.629A12.94 12.94 0 0016.003 28C22.626 28 28 22.626 28 16.003 28 9.374 22.626 3 16.003 3zm6.07 18.076c-.258.726-1.504 1.387-2.063 1.47-.53.077-1.196.11-1.93-.12a17.7 17.7 0 01-1.748-.647c-3.074-1.329-5.082-4.44-5.235-4.645-.15-.207-1.237-1.647-1.237-3.14 0-1.493.782-2.228 1.059-2.53.277-.3.604-.376.806-.376.2 0 .4.002.576.01.185.009.432-.07.676.516.252.604.855 2.089.93 2.24.075.15.126.326.025.527-.1.2-.15.326-.3.502-.15.177-.315.395-.45.53-.15.15-.306.313-.131.614.175.3.78 1.286 1.675 2.083 1.15 1.026 2.12 1.343 2.42 1.493.3.15.476.126.652-.075.175-.2.75-.876.95-1.177.2-.3.4-.25.676-.15.277.1 1.757.83 2.058.98.3.15.5.226.576.35.075.126.075.726-.183 1.452z"/>
+            </svg>
+          </span>
+          <span class="ctext">+57 317 197 1432</span>
+        </a>
+        <a class="contact-item" href="mailto:andreypaez851@gmail.com" target="_blank">
+          <span class="ci gmail">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#ffffff">
+              <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L12 9.64l8.073-6.148C21.69 2.28 24 3.434 24 5.457z"/>
+            </svg>
+          </span>
+          <span class="ctext">andreypaez851@gmail.com</span>
+        </a>
+      </div>
+
+      <div class="side-block">
+        <h3 class="side-title">Habilidades Técnicas</h3>
+        <div class="skill-row">
+          <span class="sk-label">HTML / CSS</span>
+          <div class="sk-track"><div class="sk-fill" data-w="75" style="width:75%"></div></div>
+          <span class="sk-pct">75%</span>
+        </div>
+        <div class="skill-row">
+          <span class="sk-label">Python</span>
+          <div class="sk-track"><div class="sk-fill" data-w="65" style="width:65%"></div></div>
+          <span class="sk-pct">65%</span>
+        </div>
+        <div class="skill-row">
+          <span class="sk-label">AI Platforms</span>
+          <div class="sk-track"><div class="sk-fill" data-w="70" style="width:70%"></div></div>
+          <span class="sk-pct">70%</span>
+        </div>
+        <div class="skill-row">
+          <span class="sk-label">JavaScript</span>
+          <div class="sk-track"><div class="sk-fill" data-w="60" style="width:60%"></div></div>
+          <span class="sk-pct">60%</span>
+        </div>
+      </div>
+
+      <div class="side-block">
+        <h3 class="side-title">Idiomas</h3>
+        <div class="lang-item"><span>Español</span><span class="badge native">Nativo</span></div>
+        <div class="lang-item"><span>Inglés</span><span class="badge basic">Básico</span></div>
+      </div>
+
+      <div class="side-block">
+        <h3 class="side-title">Herramientas</h3>
+        <div class="tools-grid">
+          <span class="tool">Vercel</span>
+          <span class="tool">Git</span>
+          <span class="tool">GitHub</span>
+          <span class="tool">Cursor</span>
+          <span class="tool">v0.dev</span>
+          <span class="tool">Bolt.new</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main">
+
+      <section class="ms">
+        <h2 class="sec-title">Perfil Profesional</h2>
+        <p class="profile-text">
+          Técnico en Desarrollo de Software especializado en eficiencia y entrega rápida. Combino bases sólidas de programación con herramientas de IA generativa de vanguardia — v0.dev, Bolt.new, Lovable — para acelerar el ciclo completo de desarrollo web, desde el prototipado hasta el despliegue continuo en Vercel. Especializado en construir <strong>páginas web</strong> e interfaces funcionales y modernas en mucho menos tiempo que los enfoques convencionales.
+        </p>
+      </section>
+
+      <section class="ms">
+        <h2 class="sec-title">Contrato de Aprendizaje</h2>
+        <div class="apprenticeship-box">
+          <div class="app-icon">📋</div>
+          <div class="app-content">
+            <div class="app-title">Prácticas — <span>SENA</span></div>
+            <p class="app-desc">
+              Este CV se presenta para el proceso de selección de la etapa productiva (prácticas) del programa <strong>Técnico en Desarrollo de Software</strong> — SENA. El aprendiz está habilitado para iniciar contrato de aprendizaje, aportando habilidades en programación.
+            </p>
+            <div class="app-meta">
+              <span class="app-chip">Etapa Productiva</span>
+              <span class="app-chip">Técnico en Desarrollo de Software</span>
+              <span class="app-chip">SENA — Regional Caldas</span>
+              <span class="app-chip">Contrato de aprendizaje</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ms">
+        <h2 class="sec-title">Experiencia</h2>
+        <div class="exp-card">
+          <div class="exp-header">
+            <div>
+              <h4 class="exp-role">Aprendiz Desarrollo de Software</h4>
+              <p class="exp-org">SENA · Servicio Nacional de Aprendizaje</p>
+            </div>
+            <span class="exp-date">2026-presente</span>
+          </div>
+          <ul class="exp-list">
+            <li>Construcción de interfaces modernas y funcionales usando flujos de trabajo asistidos por IA y pipelines de despliegue continuo en la nube.</li>
+            <li>Desarrollo de lógica backend y automatización de procesos con Python, reduciendo la carga operativa.</li>
+            <li>Reducción del tiempo de prototipado en un <strong>60%</strong> mediante el uso estratégico de herramientas de IA generativa en el ciclo de desarrollo.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="ms">
+        <h2 class="sec-title">Proyectos</h2>
+        <div class="proj-card">
+          <div class="proj-header">
+            <div>
+              <h4 class="proj-title">Arthemah <span class="proj-sub">— Plataforma de Chat con IA</span></h4>
+              <p class="proj-meta">Proyecto Personal · 14 meses en desarrollo</p>
+            </div>
+            <a class="proj-link" href="https://friendly-whale-talk.lovable.app" target="_blank">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Ver Demo
+            </a>
+          </div>
+          <p class="proj-desc">Aplicación de chat full-stack con dos integraciones de modelos bajo la marca <strong>Eve</strong>: <strong>Eve-1.5 Vision</strong> (modelo multimodal Qwen 7B autoalojado) y <strong>Eve Flash</strong> (Gemini 2.0 Flash). Diseñada con una interfaz moderna inspirada en los mejores productos de IA del mercado. Construida e iterada durante 14 meses desde el concepto hasta el producto desplegado.</p>
+          <div class="proj-tags">
+            <span class="ptag">Qwen 7B Vision</span>
+            <span class="ptag">Gemini 2.0 Flash</span>
+            <span class="ptag">Python</span>
+            <span class="ptag">Lovable</span>
+            <span class="ptag">Prompt</span>
+            <span class="ptag">Full-Stack</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="ms">
+        <h2 class="sec-title">Desarrollo con IA</h2>
+        <div class="ai-grid">
+          <div class="ai-card">
+            <span class="ai-icon">⚡</span>
+            <h5>Prototipado Rápido</h5>
+            <p>v0.dev · Bolt.new · Lovable</p>
+          </div>
+          <div class="ai-card">
+            <span class="ai-icon">🧠</span>
+            <h5>Prompt</h5>
+            <p>Prompts optimizados para generación de código y flujos de automatización.</p>
+          </div>
+          <div class="ai-card">
+            <span class="ai-icon">🚀</span>
+            <h5>CI/CD Deploy</h5>
+            <p>Vercel · GitHub Actions · Pipelines de entrega continua.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="ms">
+        <h2 class="sec-title">Stack Tecnológico</h2>
+        <div class="stack-row">
+          <span class="stag">HTML5</span>
+          <span class="stag">CSS3</span>
+          <span class="stag">JavaScript</span>
+          <span class="stag">Python</span>
+          <span class="stag ai">Prompt</span>
+          <span class="stag ai">IA Generativa</span>
+          <span class="stag cloud">Vercel</span>
+          <span class="stag cloud">Git</span>
+          <span class="stag cloud">GitHub</span>
+        </div>
+      </section>
+
+      <section class="ms">
+        <h2 class="sec-title">Formación</h2>
+        <div class="edu-list">
+          <div class="edu-item">
+            <div class="edu-dot"></div>
+            <div>
+              <h4>Técnico en Desarrollo de Software</h4>
+              <p>SENA — Servicio Nacional de Aprendizaje <span class="edu-badge ongoing">En Curso</span></p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-dot"></div>
+            <div>
+              <h4>Diseño y Construcción de Prototipos Mecánicos</h4>
+              <p>SENA — Servicio Nacional de Aprendizaje <span class="edu-badge done">Completado</span></p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-dot"></div>
+            <div>
+              <h4>Manejo de Procesos Biológicos</h4>
+              <p>SENA — Servicio Nacional de Aprendizaje <span class="edu-badge done">Completado</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- BOTÓN DESCARGA -->
+  <div class="dl-wrap">
+    <button class="dl-btn" id="downloadBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 3v13M7 11l5 5 5-5"/><path d="M3 19h18"/>
+      </svg>
+      <span id="btnLabel">Descargar Hoja de Vida</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
